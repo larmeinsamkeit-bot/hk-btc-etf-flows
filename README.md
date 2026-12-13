@@ -25,3 +25,6 @@ The data files are not included, because the figures belong to the sources below
 ## Reading the result
 - b1 > 0 and significant: flows follow yesterday's price rise (return chasing).
 - Compare b1 between US and HK using analysis_aum.py. In US$ the two are not comparable, because Hong Kong is under 1% of the US in size.
+
+## Research note
+[One-page note (PDF)](output/note_draft.pdf)
